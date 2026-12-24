@@ -22,7 +22,7 @@ path = "src/main.rs"
 [features]
 default = []
 python = ["dep:pyo3"]
-# `phi-scrub mcp`: an MCP server on stdio. Needs Rust 1.88 or newer (rmcp).
+# `phi-scrub mcp`: an MCP server on stdio. Needs Rust 1.89 or newer (rmcp's dependencies).
 mcp = ["dep:rmcp", "dep:tokio"]
 
 [dependencies]

@@ -80,11 +80,13 @@ phi_scrub.restore("Confirmed [EMAIL_1] for the patient.", token_map)
 
 ## MCP server
 
-`phi-scrub mcp` serves three tools over stdio. It is opt-in, behind the `mcp` feature, and needs Rust 1.88 or newer.
+`phi-scrub mcp` serves three tools over stdio. It is opt-in, behind the `mcp` feature, and needs Rust 1.89 or newer.
 
 ```bash
-cargo install --git https://github.com/JeremyGracey-AI/phi-scrub --features mcp
+cargo install --git https://github.com/JeremyGracey-AI/phi-scrub --features mcp --locked
 ```
+
+`--locked` installs the dependency versions this repository is tested with.
 
 ```json
 { "mcpServers": { "phi-scrub": { "command": "phi-scrub", "args": ["mcp"] } } }
